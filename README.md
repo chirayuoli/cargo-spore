@@ -222,7 +222,8 @@ see the roadmap in [docs/RESEARCH.md](docs/RESEARCH.md).
 - [ ] Disk-pressure homeostasis (`minimum-free-space = "20GB"` policy)
 - [ ] Offline pruning simulator over recorded workloads
 - [ ] Linux (systemd timer) and Windows (Task Scheduler) autosleep
-- [ ] Concurrent-cargo locking (`.cargo-lock` coordination)
+- [x] Concurrent-cargo locking — sleep/wake are flock-serialized and consolidate
+      refuses to run while cargo holds a build lock
 - [ ] Upstream conversation: align with cargo's GC work (rust-lang/cargo#13136)
 
 ## License
