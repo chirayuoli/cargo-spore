@@ -2,6 +2,7 @@
 
 **Your Rust build cache, 59–98% smaller while you're not using it — and back at full speed seconds after you return.**
 
+[![crates.io](https://img.shields.io/crates/v/cargo-spore.svg)](https://crates.io/crates/cargo-spore)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust](https://img.shields.io/badge/rust-stable-orange.svg)](https://www.rust-lang.org)
 [![Status](https://img.shields.io/badge/status-research%20prototype-yellow.svg)](#project-status)
@@ -52,7 +53,7 @@ Fleet mode slept five workspaces at once: **2.1 GiB → 799 MiB**, woke all five
 ## Quick start
 
 ```bash
-cargo install --path .          # installs the `cargo spore` subcommand
+cargo install cargo-spore       # installs the `cargo spore` subcommand
 
 cargo spore sleep               # shrink the current project
 cargo spore wake                # restore it (or just build — see autowake)
